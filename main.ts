@@ -1,4 +1,6 @@
 // One Pan, One Perfect Omelette — make.fun program/v1 entry.
+// Competition: u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93 — entries close 2026-12-05 22:15 Taipei.
+// Entry: a single line of 119 characters, inside the 1–1000 gate.
 //
 // Writes the answer text to $MAKEFUN_OUTPUT_DIR/entry.txt (the grader
 // mounts that as /output; locally run MAKEFUN_OUTPUT_DIR=out node main.ts).
